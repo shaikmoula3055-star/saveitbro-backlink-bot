@@ -38,6 +38,15 @@
       "status": "manual eligibility review required",
       "url": "https://phyco.org/submit"
     },
+    "https://softwareadvice.com/vendors": {
+      "status": "unverified: HTTPError"
+    },
+    "https://softwaresuggest.com/": {
+      "status": "unverified: HTTPError"
+    },
+    "https://softwareworld.co/": {
+      "status": "unverified: HTTPError"
+    },
     "https://startup88.typeform.com/to/CRjWqM": {
       "status": "unverified: HTTPError"
     },
@@ -50,6 +59,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://startupstash.com/"
+    },
+    "https://submissionwebdirectory.com/": {
+      "status": "unverified: HTTPError"
     },
     "https://thesaasdir.com/submit": {
       "policy_links": [
@@ -117,6 +129,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.somuch.com/submit-links/"
+    },
+    "https://ycombinator.com/launches": {
+      "status": "unverified: HTTPError"
     }
   },
   "observed_links": {},
