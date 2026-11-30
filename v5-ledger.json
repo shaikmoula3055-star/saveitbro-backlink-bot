@@ -16,6 +16,16 @@
       "status": "manual eligibility review required",
       "url": "https://joinly.xyz/submit-startup"
     },
+    "https://launchigniter.com/": {
+      "policy_links": [
+        "https://launchigniter.com/submit",
+        "https://launchigniter.com/directories-submission",
+        "https://launchigniter.com/directories-submission",
+        "https://launchigniter.com/submit-directories"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://launchigniter.com/"
+    },
     "https://launchpedia.co/submit": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -38,6 +48,11 @@
       "status": "manual eligibility review required",
       "url": "https://phyco.org/submit"
     },
+    "https://reallygoodemails.com/submit": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://reallygoodemails.com/search/emails/submit"
+    },
     "https://softwareadvice.com/vendors": {
       "status": "unverified: HTTPError"
     },
@@ -55,12 +70,18 @@
       "status": "manual eligibility review required",
       "url": "https://startupcollections.com/submit-product/"
     },
+    "https://startupranking.com/": {
+      "status": "unverified: HTTPError"
+    },
     "https://startupstash.com/": {
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://startupstash.com/"
     },
     "https://submissionwebdirectory.com/": {
+      "status": "unverified: HTTPError"
+    },
+    "https://submit.nextbigwhat.com/submit-your-startup": {
       "status": "unverified: HTTPError"
     },
     "https://thesaasdir.com/submit": {
@@ -117,6 +138,15 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.launchingnext.com/"
+    },
+    "https://www.saashub.com/services/submit": {
+      "policy_links": [
+        "https://www.saashub.com/submit/list",
+        "https://www.saashub.com/services/submit",
+        "https://www.saashub.com/submit/list"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.saashub.com/services/submit"
     },
     "https://www.softpedia.com/user/submit.shtml": {
       "status": "unverified: HTTPError"
