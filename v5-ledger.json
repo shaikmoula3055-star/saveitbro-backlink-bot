@@ -11,6 +11,13 @@
     "https://alternativeto.net/": {
       "status": "unverified: HTTPError"
     },
+    "https://howbrandsarebuilt.com/submit": {
+      "policy_links": [
+        "https://howbrandsarebuilt.com/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://howbrandsarebuilt.com/submit/"
+    },
     "https://joinly.xyz/submit-startup": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -30,6 +37,17 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://launchpedia.co/submit/"
+    },
+    "https://neeed.directory/": {
+      "policy_links": [
+        "https://neeed.directory/submit",
+        "https://neeed.directory/submit",
+        "https://neeed.directory/submit",
+        "https://neeed.directory/submit",
+        "https://neeed.directory/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://neeed.directory/"
     },
     "https://onepagelove.com/submit": {
       "policy_links": [
@@ -92,6 +110,12 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://thesaasdir.com/submit/"
+    },
+    "https://thingtesting.com/submit-brand": {
+      "status": "unverified: HTTPError"
+    },
+    "https://top.gg/submit": {
+      "status": "unverified: HTTPError"
     },
     "https://twelve.tools/submit-your-tool": {
       "policy_links": [
@@ -159,6 +183,11 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.somuch.com/submit-links/"
+    },
+    "https://www.tinylaunch.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.tinylaunch.com/"
     },
     "https://ycombinator.com/launches": {
       "status": "unverified: HTTPError"
