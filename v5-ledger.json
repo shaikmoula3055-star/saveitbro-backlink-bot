@@ -11,6 +11,17 @@
     "https://alternativeto.net/": {
       "status": "unverified: HTTPError"
     },
+    "https://business-software.com/": {
+      "status": "unverified: ValueError"
+    },
+    "https://ecomm.design/submit": {
+      "policy_links": [
+        "https://ecomm.design/submit",
+        "https://ecomm.design/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://ecomm.design/submit/"
+    },
     "https://howbrandsarebuilt.com/submit": {
       "policy_links": [
         "https://howbrandsarebuilt.com/submit/"
@@ -37,6 +48,14 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://launchpedia.co/submit/"
+    },
+    "https://madewithvuejs.com/submit": {
+      "policy_links": [
+        "https://madewithvuejs.com/submit",
+        "https://madewithvuejs.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://madewithvuejs.com/submit"
     },
     "https://neeed.directory/": {
       "policy_links": [
@@ -101,6 +120,11 @@
     },
     "https://submit.nextbigwhat.com/submit-your-startup": {
       "status": "unverified: HTTPError"
+    },
+    "https://techdirectory.io/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.techdirectory.io/"
     },
     "https://thesaasdir.com/submit": {
       "policy_links": [
@@ -183,6 +207,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.somuch.com/submit-links/"
+    },
+    "https://www.startupfa.st/": {
+      "policy_links": [
+        "https://www.startupfa.st/submit",
+        "https://www.startupfa.st/submit",
+        "https://www.startupfa.st/submit",
+        "https://www.startupfa.st/submit",
+        "https://www.startupfa.st/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.startupfa.st/"
     },
     "https://www.tinylaunch.com/": {
       "policy_links": [],
