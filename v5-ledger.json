@@ -22,6 +22,9 @@
       "status": "manual eligibility review required",
       "url": "https://ecomm.design/submit/"
     },
+    "https://gpt3demo.com/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://howbrandsarebuilt.com/submit": {
       "policy_links": [
         "https://howbrandsarebuilt.com/submit/"
@@ -33,6 +36,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://joinly.xyz/submit-startup"
+    },
+    "https://lapa.ninja/submit": {
+      "status": "unverified: HTTPError"
     },
     "https://launchigniter.com/": {
       "policy_links": [
@@ -89,6 +95,11 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://reallygoodemails.com/search/emails/submit"
+    },
+    "https://saasaitools.com/submit": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://saasaitools.com/join/"
     },
     "https://softwareadvice.com/vendors": {
       "status": "unverified: HTTPError"
@@ -219,10 +230,26 @@
       "status": "manual eligibility review required",
       "url": "https://www.startupfa.st/"
     },
+    "https://www.techpluto.com/submit-startup": {
+      "policy_links": [
+        "https://www.techpluto.com/submit-startup/",
+        "https://www.techpluto.com/submit-startup/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.techpluto.com/submit-startup/"
+    },
     "https://www.tinylaunch.com/": {
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.tinylaunch.com/"
+    },
+    "https://www.webguruawards.com/site-submit": {
+      "policy_links": [
+        "https://www.webguruawards.com/pricing#plan-single",
+        "https://www.webguruawards.com/pricing#plan-single"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.webguruawards.com/site-submit"
     },
     "https://ycombinator.com/launches": {
       "status": "unverified: HTTPError"
