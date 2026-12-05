@@ -63,6 +63,9 @@
       "status": "manual eligibility review required",
       "url": "https://madewithvuejs.com/submit"
     },
+    "https://maxibestof.one/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://neeed.directory/": {
       "policy_links": [
         "https://neeed.directory/submit",
@@ -113,6 +116,9 @@
     "https://startup88.typeform.com/to/CRjWqM": {
       "status": "unverified: HTTPError"
     },
+    "https://startupbonsai.com/": {
+      "status": "unverified: HTTPError"
+    },
     "https://startupcollections.com/submit-product": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -120,6 +126,17 @@
     },
     "https://startupranking.com/": {
       "status": "unverified: HTTPError"
+    },
+    "https://startupslab.site/": {
+      "policy_links": [
+        "https://startupslab.site/submit-product",
+        "https://startupslab.site/submit-product",
+        "https://startupslab.site/submit-product",
+        "https://startupslab.site/submit-product",
+        "https://startupslab.site/guidelines"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://startupslab.site/"
     },
     "https://startupstash.com/": {
       "policy_links": [],
@@ -137,6 +154,16 @@
       "status": "manual eligibility review required",
       "url": "https://www.techdirectory.io/"
     },
+    "https://thehiveindex.com/submit": {
+      "policy_links": [
+        "https://thehiveindex.com/submit/",
+        "https://thehiveindex.com/submit/add/",
+        "https://thehiveindex.com/submit/add/",
+        "https://thehiveindex.com/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://thehiveindex.com/submit/"
+    },
     "https://thesaasdir.com/submit": {
       "policy_links": [
         "https://thesaasdir.com/submit/",
@@ -148,6 +175,14 @@
     },
     "https://thingtesting.com/submit-brand": {
       "status": "unverified: HTTPError"
+    },
+    "https://tools.launchllama.co/": {
+      "policy_links": [
+        "https://tools.launchllama.co/submit",
+        "https://tools.launchllama.co/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://tools.launchllama.co/"
     },
     "https://top.gg/submit": {
       "status": "unverified: HTTPError"
