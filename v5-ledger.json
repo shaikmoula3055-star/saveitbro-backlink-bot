@@ -55,6 +55,14 @@
       "status": "manual eligibility review required",
       "url": "https://launchpedia.co/submit/"
     },
+    "https://letterlist.com/submit": {
+      "policy_links": [
+        "https://letterlist.com/submit/",
+        "https://letterlist.com/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://letterlist.com/submit/"
+    },
     "https://madewithvuejs.com/submit": {
       "policy_links": [
         "https://madewithvuejs.com/submit",
@@ -85,6 +93,11 @@
       "status": "manual eligibility review required",
       "url": "https://onepagelove.com/submit"
     },
+    "https://openstartuplist.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://openstartuplist.com/"
+    },
     "https://phyco.org/submit": {
       "policy_links": [
         "https://phyco.org/submit",
@@ -93,6 +106,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://phyco.org/submit"
+    },
+    "https://promoteproject.com/submit-startup": {
+      "status": "unverified: HTTPError"
     },
     "https://reallygoodemails.com/submit": {
       "policy_links": [],
@@ -114,6 +130,9 @@
       "status": "unverified: HTTPError"
     },
     "https://startup88.typeform.com/to/CRjWqM": {
+      "status": "unverified: HTTPError"
+    },
+    "https://startupblink.com/": {
       "status": "unverified: HTTPError"
     },
     "https://startupbonsai.com/": {
@@ -142,6 +161,11 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://startupstash.com/"
+    },
+    "https://startupxplore.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startupxplore.com/en"
     },
     "https://submissionwebdirectory.com/": {
       "status": "unverified: HTTPError"
