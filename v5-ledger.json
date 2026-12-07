@@ -129,6 +129,15 @@
     "https://softwareworld.co/": {
       "status": "unverified: HTTPError"
     },
+    "https://spectacle.is/submit": {
+      "policy_links": [
+        "https://startupvideos.com/submit",
+        "https://startupvideos.com/auth/signup?redirectTo=%2Fsubmit",
+        "https://startupvideos.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://startupvideos.com/auth/login?redirectTo=%2Fsubmit"
+    },
     "https://startup88.typeform.com/to/CRjWqM": {
       "status": "unverified: HTTPError"
     },
@@ -142,6 +151,17 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://startupcollections.com/submit-product/"
+    },
+    "https://startupdope.com/submit-news": {
+      "policy_links": [
+        "https://startupdope.com/submit",
+        "https://startupdope.com/submit",
+        "https://startupdope.com/submit/new",
+        "https://startupdope.com/submit/new",
+        "https://startupdope.com/submit/new"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://startupdope.com/submit"
     },
     "https://startupranking.com/": {
       "status": "unverified: HTTPError"
@@ -161,6 +181,20 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://startupstash.com/"
+    },
+    "https://startuptracker.io/crowdsourcing": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startuptracker.io/crowdsourcing"
+    },
+    "https://startuptrusted.com/": {
+      "policy_links": [
+        "https://startuptrusted.com/submit",
+        "https://startuptrusted.com/startup/unblur-image-ai",
+        "https://startuptrusted.com/startup/supaaah"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://startuptrusted.com/"
     },
     "https://startupxplore.com/": {
       "policy_links": [],
@@ -301,6 +335,13 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.tinylaunch.com/"
+    },
+    "https://www.uneed.best/submit-a-tool": {
+      "policy_links": [
+        "https://www.uneed.best/submit-a-tool"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.uneed.best/submit-a-tool"
     },
     "https://www.webguruawards.com/site-submit": {
       "policy_links": [
