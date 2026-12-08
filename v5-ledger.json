@@ -8,6 +8,9 @@
       "status": "manual eligibility review required",
       "url": "https://aitoolsdirectory.com/submit-tool"
     },
+    "https://allthingsai.com/submit": {
+      "status": "unverified: gaierror"
+    },
     "https://alternativeto.net/": {
       "status": "unverified: HTTPError"
     },
@@ -147,6 +150,14 @@
     "https://startupbonsai.com/": {
       "status": "unverified: HTTPError"
     },
+    "https://startupbuffer.com/site/submit": {
+      "policy_links": [
+        "https://startupbuffer.com/site/submit",
+        "https://startupbuffer.com/site/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://startupbuffer.com/site/submit"
+    },
     "https://startupcollections.com/submit-product": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -165,6 +176,11 @@
     },
     "https://startupranking.com/": {
       "status": "unverified: HTTPError"
+    },
+    "https://startups.co.uk/contact-us": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startups.co.uk/contact-us/"
     },
     "https://startupslab.site/": {
       "policy_links": [
@@ -234,6 +250,9 @@
     "https://thingtesting.com/submit-brand": {
       "status": "unverified: HTTPError"
     },
+    "https://tinystartups.com/": {
+      "status": "unverified: HTTPError"
+    },
     "https://tools.launchllama.co/": {
       "policy_links": [
         "https://tools.launchllama.co/submit",
@@ -258,6 +277,13 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.aitoolzdir.com/submit"
+    },
+    "https://www.cipinet.com/submit.php": {
+      "policy_links": [
+        "https://www.cipinet.com/submit.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.cipinet.com/submit.php"
     },
     "https://www.dropyourai.com/submit-tool": {
       "policy_links": [
