@@ -14,6 +14,9 @@
     "https://alternativeto.net/": {
       "status": "unverified: HTTPError"
     },
+    "https://botlist.co/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://business-software.com/": {
       "status": "unverified: ValueError"
     },
@@ -42,6 +45,9 @@
     },
     "https://lapa.ninja/submit": {
       "status": "unverified: HTTPError"
+    },
+    "https://launched.io/SubmitStartup": {
+      "status": "unverified: URLError"
     },
     "https://launchigniter.com/": {
       "policy_links": [
@@ -87,6 +93,15 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://neeed.directory/"
+    },
+    "https://nocodelist.co/submit": {
+      "policy_links": [
+        "https://nocodelist.co/submit",
+        "https://nocodelist.co/submit",
+        "https://nocodelist.co/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://nocodelist.co/submit"
     },
     "https://onepagelove.com/submit": {
       "policy_links": [
@@ -143,6 +158,17 @@
     },
     "https://startup88.typeform.com/to/CRjWqM": {
       "status": "unverified: HTTPError"
+    },
+    "https://startupbase.io/": {
+      "policy_links": [
+        "https://startupbase.io/submit#mcp",
+        "https://startupbase.io/products/formsubmit",
+        "https://startupbase.io/products/formsubmit",
+        "https://startupbase.io/products/formsubmit",
+        "https://startupbase.io/submit#mcp"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://startupbase.io/"
     },
     "https://startupblink.com/": {
       "status": "unverified: HTTPError"
@@ -316,6 +342,11 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.launchingnext.com/"
+    },
+    "https://www.romanianstartups.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.romanianstartups.com/"
     },
     "https://www.saashub.com/services/submit": {
       "policy_links": [
