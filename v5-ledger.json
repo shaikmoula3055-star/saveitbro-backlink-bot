@@ -20,6 +20,16 @@
     "https://business-software.com/": {
       "status": "unverified: ValueError"
     },
+    "https://cartcraze.com/submit": {
+      "policy_links": [
+        "https://cartcraze.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://cartcraze.com/submit"
+    },
+    "https://claudepro.directory/": {
+      "status": "unverified: gaierror"
+    },
     "https://ecomm.design/submit": {
       "policy_links": [
         "https://ecomm.design/submit",
@@ -128,6 +138,13 @@
     "https://promoteproject.com/submit-startup": {
       "status": "unverified: HTTPError"
     },
+    "https://proofstories.io/directory": {
+      "policy_links": [
+        "https://proofstories.io/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://proofstories.io/directory/"
+    },
     "https://reallygoodemails.com/submit": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -199,6 +216,11 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://startupdope.com/submit"
+    },
+    "https://startupinspire.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.startupinspire.com/"
     },
     "https://startupranking.com/": {
       "status": "unverified: HTTPError"
@@ -275,6 +297,15 @@
     },
     "https://thingtesting.com/submit-brand": {
       "status": "unverified: HTTPError"
+    },
+    "https://tinylaunchpad.com/": {
+      "policy_links": [
+        "https://tinylaunchpad.com/projects/submit",
+        "https://tinylaunchpad.com/projects/submit",
+        "https://tinylaunchpad.com/projects/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://tinylaunchpad.com/"
     },
     "https://tinystartups.com/": {
       "status": "unverified: HTTPError"
