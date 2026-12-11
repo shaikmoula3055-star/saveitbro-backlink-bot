@@ -1,5 +1,11 @@
 {
   "candidates": {
+    "https://aicyclopedia.com/submit": {
+      "status": "unverified: HTTPError"
+    },
+    "https://aitooldirectory.com/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://aitoolsdirectory.com/submit-tool": {
       "policy_links": [
         "https://aitoolsdirectory.com/submit-tool",
@@ -29,6 +35,13 @@
     },
     "https://claudepro.directory/": {
       "status": "unverified: gaierror"
+    },
+    "https://coindoo.com/submit-press-release": {
+      "policy_links": [
+        "https://coindoo.com/submit-press-release/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://coindoo.com/submit-press-release/"
     },
     "https://ecomm.design/submit": {
       "policy_links": [
@@ -225,10 +238,20 @@
     "https://startupranking.com/": {
       "status": "unverified: HTTPError"
     },
+    "https://startupresources.io/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startupresources.io/"
+    },
     "https://startups.co.uk/contact-us": {
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://startups.co.uk/contact-us/"
+    },
+    "https://startupsavant.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startupsavant.com/"
     },
     "https://startupslab.site/": {
       "policy_links": [
