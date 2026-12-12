@@ -3,6 +3,9 @@
     "https://aicyclopedia.com/submit": {
       "status": "unverified: HTTPError"
     },
+    "https://aidatabase.com/submit": {
+      "status": "unverified: URLError"
+    },
     "https://aitooldirectory.com/submit": {
       "status": "unverified: HTTPError"
     },
@@ -50,6 +53,13 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://ecomm.design/submit/"
+    },
+    "https://fmhy.pages.dev/other/contributing": {
+      "policy_links": [
+        "https://fmhy.pages.dev/other/contributing"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://fmhy.pages.dev/other/contributing"
     },
     "https://gpt3demo.com/submit": {
       "status": "unverified: HTTPError"
@@ -365,6 +375,13 @@
       "status": "manual eligibility review required",
       "url": "https://www.cipinet.com/submit.php"
     },
+    "https://www.directory6.org/": {
+      "policy_links": [
+        "https://directory6.org/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.directory6.org/"
+    },
     "https://www.dropyourai.com/submit-tool": {
       "policy_links": [
         "https://www.dropyourai.com/pricing#submit",
@@ -433,6 +450,20 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.startupfa.st/"
+    },
+    "https://www.startups.fm/": {
+      "policy_links": [
+        "https://www.startups.fm/submit",
+        "https://www.startups.fm/submit",
+        "https://www.startups.fm/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.startups.fm/"
+    },
+    "https://www.startupschool.org/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.startupschool.org/"
     },
     "https://www.techpluto.com/submit-startup": {
       "policy_links": [
