@@ -1,5 +1,16 @@
 {
   "candidates": {
+    "https://aiagentsdirectory.com/": {
+      "policy_links": [
+        "https://aiagentsdirectory.com/submit-agency",
+        "https://aiagentsdirectory.com/submit-agent",
+        "https://aiagentsdirectory.com/submit-agent",
+        "https://aiagentsdirectory.com/submit-agency",
+        "https://aiagentsdirectory.com/submit-agent"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://aiagentsdirectory.com/"
+    },
     "https://aicyclopedia.com/submit": {
       "status": "unverified: HTTPError"
     },
@@ -78,6 +89,11 @@
     },
     "https://lapa.ninja/submit": {
       "status": "unverified: HTTPError"
+    },
+    "https://launch.cab/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://launch.cab/"
     },
     "https://launched.io/SubmitStartup": {
       "status": "unverified: URLError"
@@ -239,6 +255,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://startupdope.com/submit"
+    },
+    "https://startupfa.me/": {
+      "status": "unverified: HTTPError"
     },
     "https://startupinspire.com/": {
       "policy_links": [],
@@ -409,6 +428,14 @@
       "status": "manual eligibility review required",
       "url": "https://www.indiehackers.com/"
     },
+    "https://www.justdirectory.org/": {
+      "policy_links": [
+        "https://www.justdirectory.org/submit.php",
+        "https://www.justdirectory.org/submit.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.justdirectory.org/"
+    },
     "https://www.launchingnext.com/": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -484,6 +511,13 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.uneed.best/submit-a-tool"
+    },
+    "https://www.upsdirectory.com/": {
+      "policy_links": [
+        "https://upsdirectory.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.upsdirectory.com/"
     },
     "https://www.webguruawards.com/site-submit": {
       "policy_links": [
