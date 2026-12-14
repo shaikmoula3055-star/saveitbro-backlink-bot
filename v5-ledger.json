@@ -20,6 +20,9 @@
     "https://aitooldirectory.com/submit": {
       "status": "unverified: HTTPError"
     },
+    "https://aitoolhunt.com/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://aitoolsdirectory.com/submit-tool": {
       "policy_links": [
         "https://aitoolsdirectory.com/submit-tool",
@@ -64,6 +67,13 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://ecomm.design/submit/"
+    },
+    "https://flatui.com/submit-flat-ui-designs": {
+      "policy_links": [
+        "https://flatui.com/submit-flat-ui-designs/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://flatui.com/submit-flat-ui-designs/"
     },
     "https://fmhy.pages.dev/other/contributing": {
       "policy_links": [
@@ -112,6 +122,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://launchpedia.co/submit/"
+    },
+    "https://letsventure.com/join/startup": {
+      "status": "unverified: HTTPError"
     },
     "https://letterlist.com/submit": {
       "policy_links": [
@@ -441,6 +454,13 @@
       "status": "manual eligibility review required",
       "url": "https://www.launchingnext.com/"
     },
+    "https://www.poordirectory.com/": {
+      "policy_links": [
+        "https://www.poordirectory.com/submit.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.poordirectory.com/"
+    },
     "https://www.romanianstartups.com/": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -491,6 +511,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.startupschool.org/"
+    },
+    "https://www.startupworld.com/": {
+      "status": "unverified: HTTPError"
     },
     "https://www.techpluto.com/submit-startup": {
       "policy_links": [
