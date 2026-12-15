@@ -60,6 +60,17 @@
       "status": "manual eligibility review required",
       "url": "https://coindoo.com/submit-press-release/"
     },
+    "https://dododirectory.com/": {
+      "policy_links": [
+        "https://dododirectory.com/submit",
+        "https://dododirectory.com/submit",
+        "https://dododirectory.com/submit",
+        "https://dododirectory.com/submit",
+        "https://dododirectory.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://dododirectory.com/"
+    },
     "https://ecomm.design/submit": {
       "policy_links": [
         "https://ecomm.design/submit",
@@ -325,6 +336,9 @@
       "status": "manual eligibility review required",
       "url": "https://startuptrusted.com/"
     },
+    "https://startupwonders.com/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://startupxplore.com/": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -393,12 +407,29 @@
       "status": "manual eligibility review required",
       "url": "https://twelve.tools/submit-your-tool"
     },
+    "https://whatlaunched.today/": {
+      "policy_links": [
+        "https://whatlaunched.today/auth/signup?returnUrl=%2Fdashboard%2Fsubmit",
+        "https://whatlaunched.today/auth/signup?returnUrl=%2Fdashboard%2Fsubmit",
+        "https://whatlaunched.today/auth/signup?returnUrl=%2Fdashboard%2Fsubmit%3Ftier%3Dquick-launch",
+        "https://whatlaunched.today/auth/signup?returnUrl=%2Fdashboard%2Fsubmit%3Ftier%3Dskip-line",
+        "https://whatlaunched.today/auth/signup?returnUrl=%2Fdashboard%2Fsubmit%3Ftier%3Dpremium-spot"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://whatlaunched.today/"
+    },
+    "https://www.abstractdirectory.net/": {
+      "status": "unverified: TimeoutError"
+    },
     "https://www.aitoolzdir.com/submit": {
       "policy_links": [
         "https://www.aitoolzdir.com/submit"
       ],
       "status": "manual eligibility review required",
       "url": "https://www.aitoolzdir.com/submit"
+    },
+    "https://www.alive-directory.com/": {
+      "status": "unverified: HTTPError"
     },
     "https://www.cipinet.com/submit.php": {
       "policy_links": [
