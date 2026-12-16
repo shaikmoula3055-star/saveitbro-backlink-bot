@@ -344,6 +344,9 @@
       "status": "manual eligibility review required",
       "url": "https://startupxplore.com/en"
     },
+    "https://stellarlaunch.org/": {
+      "status": "unverified: HTTPError"
+    },
     "https://submissionwebdirectory.com/": {
       "status": "unverified: HTTPError"
     },
@@ -421,6 +424,9 @@
     "https://www.abstractdirectory.net/": {
       "status": "unverified: TimeoutError"
     },
+    "https://www.acedirectory.org/": {
+      "status": "unverified: TimeoutError"
+    },
     "https://www.aitoolzdir.com/submit": {
       "policy_links": [
         "https://www.aitoolzdir.com/submit"
@@ -430,6 +436,9 @@
     },
     "https://www.alive-directory.com/": {
       "status": "unverified: HTTPError"
+    },
+    "https://www.ask-directory.com/": {
+      "status": "unverified: TimeoutError"
     },
     "https://www.cipinet.com/submit.php": {
       "policy_links": [
@@ -545,6 +554,20 @@
     },
     "https://www.startupworld.com/": {
       "status": "unverified: HTTPError"
+    },
+    "https://www.submitexpress.com/": {
+      "policy_links": [
+        "https://www.submitexpress.com/",
+        "https://www.submitexpress.com/blog/feed/",
+        "https://www.submitexpress.com/",
+        "https://www.submitexpress.com/seo/",
+        "https://www.submitexpress.com/seo/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.submitexpress.com/"
+    },
+    "https://www.target-directory.com/": {
+      "status": "unverified: URLError"
     },
     "https://www.techpluto.com/submit-startup": {
       "policy_links": [
