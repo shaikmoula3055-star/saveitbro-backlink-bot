@@ -93,6 +93,11 @@
       "status": "manual eligibility review required",
       "url": "https://fmhy.pages.dev/other/contributing"
     },
+    "https://getworm.com/submit-startup": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://getworm.com/submit-startup"
+    },
     "https://gpt3demo.com/submit": {
       "status": "unverified: HTTPError"
     },
@@ -107,6 +112,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://joinly.xyz/submit-startup"
+    },
+    "https://karostartup.com/advertise-with-us": {
+      "status": "unverified: HTTPError"
     },
     "https://lapa.ninja/submit": {
       "status": "unverified: HTTPError"
@@ -454,6 +462,15 @@
       "status": "manual eligibility review required",
       "url": "https://www.directory6.org/"
     },
+    "https://www.directorycritic.com/": {
+      "policy_links": [
+        "https://www.directorycritic.com/seo-services/directory-submissions.php",
+        "https://www.directorycritic.com/seo-services/niche-directory-submission.php",
+        "https://www.directorycritic.com/seo-services/local-listings.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.directorycritic.com/"
+    },
     "https://www.dropyourai.com/submit-tool": {
       "policy_links": [
         "https://www.dropyourai.com/pricing#submit",
@@ -480,6 +497,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.indiehackers.com/"
+    },
+    "https://www.jasminedirectory.com/": {
+      "policy_links": [
+        "https://www.jasminedirectory.com/index.php?a=2070753691",
+        "https://www.jasminedirectory.com/index.php?a=2070753691",
+        "https://www.jasminedirectory.com/guidelines.html",
+        "https://www.jasminedirectory.com/guidelines.html",
+        "https://www.jasminedirectory.com/guidelines.html"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.jasminedirectory.com/"
     },
     "https://www.justdirectory.org/": {
       "policy_links": [
@@ -537,6 +565,11 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.startupfa.st/"
+    },
+    "https://www.startups-list.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startups-list.com/cities"
     },
     "https://www.startups.fm/": {
       "policy_links": [
