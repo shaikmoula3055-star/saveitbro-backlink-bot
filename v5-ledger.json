@@ -60,6 +60,14 @@
       "status": "manual eligibility review required",
       "url": "https://coindoo.com/submit-press-release/"
     },
+    "https://deeplaunch.io/": {
+      "policy_links": [
+        "https://deeplaunch.io/submit",
+        "https://deeplaunch.io/submit-directory"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://deeplaunch.io/"
+    },
     "https://dododirectory.com/": {
       "policy_links": [
         "https://dododirectory.com/submit",
@@ -92,6 +100,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://fmhy.pages.dev/other/contributing"
+    },
+    "https://futureagi.tools/submit": {
+      "status": "unverified: gaierror"
     },
     "https://getworm.com/submit-startup": {
       "policy_links": [],
@@ -206,6 +217,11 @@
       "status": "manual eligibility review required",
       "url": "https://phyco.org/submit"
     },
+    "https://poweredbyai.app/submit-tool": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://poweredbyai.app/submit-tool"
+    },
     "https://promoteproject.com/submit-startup": {
       "status": "unverified: HTTPError"
     },
@@ -225,6 +241,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://saasaitools.com/join/"
+    },
+    "https://saascss.com/submit": {
+      "status": "unverified: URLError"
     },
     "https://softwareadvice.com/vendors": {
       "status": "unverified: HTTPError"
@@ -521,6 +540,13 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.launchingnext.com/"
+    },
+    "https://www.one-sublime-directory.com/": {
+      "policy_links": [
+        "https://one-sublime-directory.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.one-sublime-directory.com/"
     },
     "https://www.poordirectory.com/": {
       "policy_links": [
