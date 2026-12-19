@@ -344,6 +344,14 @@
       "status": "manual eligibility review required",
       "url": "https://startupslab.site/"
     },
+    "https://startupsoflondon.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://startupsoflondon.com/"
+    },
+    "https://startupstage.app/": {
+      "status": "unverified: gaierror"
+    },
     "https://startupstash.com/": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -437,6 +445,22 @@
       "status": "manual eligibility review required",
       "url": "https://twelve.tools/submit-your-tool"
     },
+    "https://unboxingstartups.com/contact": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://unboxingstartups.com/contact/"
+    },
+    "https://uno.directory/": {
+      "policy_links": [
+        "https://uno.directory/submit",
+        "https://uno.directory/dashboard/bulk",
+        "https://uno.directory/submit",
+        "https://uno.directory/submit",
+        "https://uno.directory/submit-tool"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://uno.directory/"
+    },
     "https://whatlaunched.today/": {
       "policy_links": [
         "https://whatlaunched.today/auth/signup?returnUrl=%2Fdashboard%2Fsubmit",
@@ -506,6 +530,9 @@
     },
     "https://www.f6s.com/directory/companies": {
       "status": "unverified: HTTPError"
+    },
+    "https://www.first100users.com/submit": {
+      "status": "unverified: gaierror"
     },
     "https://www.futuretools.io/submit-a-tool": {
       "status": "unverified: HTTPError"
