@@ -17,6 +17,9 @@
     "https://aidatabase.com/submit": {
       "status": "unverified: URLError"
     },
+    "https://aimarketing.directory/": {
+      "status": "unverified: HTTPError"
+    },
     "https://aitooldirectory.com/submit": {
       "status": "unverified: HTTPError"
     },
@@ -175,6 +178,11 @@
     "https://maxibestof.one/submit": {
       "status": "unverified: HTTPError"
     },
+    "https://mystartuptool.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://mystartuptool.com/"
+    },
     "https://neeed.directory/": {
       "policy_links": [
         "https://neeed.directory/submit",
@@ -221,6 +229,15 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://poweredbyai.app/submit-tool"
+    },
+    "https://productivity.directory/": {
+      "policy_links": [
+        "https://productivity.directory/s/submit",
+        "https://productivity.directory/s/submit",
+        "https://productivity.directory/s/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://productivity.directory/"
     },
     "https://promoteproject.com/submit-startup": {
       "status": "unverified: HTTPError"
@@ -472,6 +489,14 @@
       "status": "manual eligibility review required",
       "url": "https://whatlaunched.today/"
     },
+    "https://www.abc-directory.com/": {
+      "policy_links": [
+        "https://www.abc-directory.com/submiturl",
+        "https://www.abc-directory.com/submiturl"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.abc-directory.com/"
+    },
     "https://www.abstractdirectory.net/": {
       "status": "unverified: TimeoutError"
     },
@@ -574,6 +599,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.one-sublime-directory.com/"
+    },
+    "https://www.pegasusdirectory.com/": {
+      "status": "unverified: HTTPError"
     },
     "https://www.poordirectory.com/": {
       "policy_links": [
