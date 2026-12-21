@@ -90,6 +90,15 @@
       "status": "manual eligibility review required",
       "url": "https://ecomm.design/submit/"
     },
+    "https://fastlaunch.io/": {
+      "policy_links": [
+        "https://fastlaunch.io/projects/submit",
+        "https://fastlaunch.io/sign-in?redirect=/projects/submit",
+        "https://fastlaunch.io/projects/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://fastlaunch.io/"
+    },
     "https://flatui.com/submit-flat-ui-designs": {
       "policy_links": [
         "https://flatui.com/submit-flat-ui-designs/"
@@ -238,6 +247,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://productivity.directory/"
+    },
+    "https://productlaunchpad.app/": {
+      "status": "unverified: HTTPError"
     },
     "https://promoteproject.com/submit-startup": {
       "status": "unverified: HTTPError"
@@ -510,11 +522,21 @@
       "status": "manual eligibility review required",
       "url": "https://www.aitoolzdir.com/submit"
     },
+    "https://www.alistdirectory.com/": {
+      "status": "unverified: HTTPError"
+    },
     "https://www.alive-directory.com/": {
       "status": "unverified: HTTPError"
     },
     "https://www.ask-directory.com/": {
       "status": "unverified: TimeoutError"
+    },
+    "https://www.avivadirectory.com/": {
+      "policy_links": [
+        "https://www.avivadirectory.com/submit.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.avivadirectory.com/"
     },
     "https://www.cipinet.com/submit.php": {
       "policy_links": [
@@ -538,6 +560,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.directorycritic.com/"
+    },
+    "https://www.directoryvault.com/": {
+      "status": "unverified: HTTPError"
     },
     "https://www.dropyourai.com/submit-tool": {
       "policy_links": [
