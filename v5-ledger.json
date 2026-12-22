@@ -150,6 +150,11 @@
     "https://launched.io/SubmitStartup": {
       "status": "unverified: URLError"
     },
+    "https://launched.site/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://launched.site/"
+    },
     "https://launchigniter.com/": {
       "policy_links": [
         "https://launchigniter.com/submit",
@@ -343,6 +348,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.startupinspire.com/"
+    },
+    "https://startuplist.in/": {
+      "status": "unverified: URLError"
     },
     "https://startupranking.com/": {
       "status": "unverified: HTTPError"
@@ -587,6 +595,14 @@
     "https://www.futuretools.io/submit-a-tool": {
       "status": "unverified: HTTPError"
     },
+    "https://www.highrankdirectory.com/": {
+      "policy_links": [
+        "https://www.highrankdirectory.com/submit.php",
+        "https://www.highrankdirectory.com/submit_article.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.highrankdirectory.com/"
+    },
     "https://www.indiehackers.com/": {
       "policy_links": [
         "https://www.indiehackers.com/new-post"
@@ -660,6 +676,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.somuch.com/submit-links/"
+    },
+    "https://www.spacebandits.io/startups": {
+      "policy_links": [
+        "https://www.spacebandits.io/submit",
+        "https://www.spacebandits.io/submit/interview"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.spacebandits.io/startups"
+    },
+    "https://www.startupbenchmarks.com/": {
+      "status": "unverified: HTTPError"
     },
     "https://www.startupfa.st/": {
       "policy_links": [
