@@ -90,6 +90,11 @@
       "status": "manual eligibility review required",
       "url": "https://ecomm.design/submit/"
     },
+    "https://emojilaunch.com/submit": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://emojilaunch.com/submit"
+    },
     "https://fastlaunch.io/": {
       "policy_links": [
         "https://fastlaunch.io/projects/submit",
@@ -229,6 +234,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://openstartuplist.com/"
+    },
+    "https://oyestartups.com/contact": {
+      "status": "unverified: URLError"
     },
     "https://phyco.org/submit": {
       "policy_links": [
@@ -523,6 +531,15 @@
     "https://www.acedirectory.org/": {
       "status": "unverified: TimeoutError"
     },
+    "https://www.aidirectory.org/": {
+      "policy_links": [
+        "https://www.aidirectory.org/user-submit/",
+        "https://www.aidirectory.org/user-submit/",
+        "https://www.aidirectory.org/user-submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.aidirectory.org/"
+    },
     "https://www.aitoolzdir.com/submit": {
       "policy_links": [
         "https://www.aitoolzdir.com/submit"
@@ -634,6 +651,14 @@
       "status": "manual eligibility review required",
       "url": "https://www.launchingnext.com/"
     },
+    "https://www.marketinginternetdirectory.com/": {
+      "policy_links": [
+        "https://www.marketinginternetdirectory.com/submit.php",
+        "https://www.marketinginternetdirectory.com/submit_article.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.marketinginternetdirectory.com/"
+    },
     "https://www.one-sublime-directory.com/": {
       "policy_links": [
         "https://one-sublime-directory.com/submit"
@@ -684,6 +709,16 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.spacebandits.io/startups"
+    },
+    "https://www.startupaitools.com/": {
+      "policy_links": [
+        "https://www.startupaitools.com/submit-ai-tools/",
+        "https://www.startupaitools.com/submit-ai-tools/",
+        "https://www.startupaitools.com/submit-ai-tools/",
+        "https://www.startupaitools.com/submit-ai-tools/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.startupaitools.com/"
     },
     "https://www.startupbenchmarks.com/": {
       "status": "unverified: HTTPError"
