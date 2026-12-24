@@ -20,6 +20,11 @@
     "https://aimarketing.directory/": {
       "status": "unverified: HTTPError"
     },
+    "https://aioftheday.com/submit-a-tool": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://aioftheday.com/submit-a-tool"
+    },
     "https://aitooldirectory.com/submit": {
       "status": "unverified: HTTPError"
     },
@@ -402,6 +407,9 @@
       "status": "manual eligibility review required",
       "url": "https://startupstash.com/"
     },
+    "https://startuptoolslist.com/": {
+      "status": "unverified: gaierror"
+    },
     "https://startuptracker.io/crowdsourcing": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -563,6 +571,9 @@
       "status": "manual eligibility review required",
       "url": "https://www.avivadirectory.com/"
     },
+    "https://www.canopydirectory.com/suggest-tool": {
+      "status": "unverified: HTTPError"
+    },
     "https://www.cipinet.com/submit.php": {
       "policy_links": [
         "https://www.cipinet.com/submit.php"
@@ -651,6 +662,14 @@
       "status": "manual eligibility review required",
       "url": "https://www.launchingnext.com/"
     },
+    "https://www.launchvault.dev/": {
+      "policy_links": [
+        "https://www.launchvault.dev/projects/submit",
+        "https://www.launchvault.dev/projects/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.launchvault.dev/"
+    },
     "https://www.marketinginternetdirectory.com/": {
       "policy_links": [
         "https://www.marketinginternetdirectory.com/submit.php",
@@ -675,6 +694,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.poordirectory.com/"
+    },
+    "https://www.prolinkdirectory.com/": {
+      "policy_links": [
+        "https://www.prolinkdirectory.com/submit.php",
+        "https://www.prolinkdirectory.com/submitarticle.php",
+        "http://www.prolinkdirectory.com/submit.php",
+        "http://www.prolinkdirectory.com/submitarticle.php",
+        "https://www.prolinkdirectory.com/submit.php"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.prolinkdirectory.com/"
     },
     "https://www.romanianstartups.com/": {
       "policy_links": [],
