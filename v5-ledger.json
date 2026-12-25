@@ -218,6 +218,14 @@
       "status": "manual eligibility review required",
       "url": "https://neeed.directory/"
     },
+    "https://nextgentools.me/submit-your-tool": {
+      "policy_links": [
+        "https://nextgentools.me/submit-your-tool",
+        "https://nextgentools.me/submit-your-tool"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://nextgentools.me/submit-your-tool/"
+    },
     "https://nocodelist.co/submit": {
       "policy_links": [
         "https://nocodelist.co/submit",
@@ -525,6 +533,20 @@
       "status": "manual eligibility review required",
       "url": "https://whatlaunched.today/"
     },
+    "https://www.01webdirectory.com/": {
+      "policy_links": [
+        "https://www.01webdirectory.com/submitguide.aspx",
+        "https://www.01webdirectory.com/submitguide.aspx"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.01webdirectory.com/"
+    },
+    "https://www.10directory.com/": {
+      "status": "unverified: HTTPError"
+    },
+    "https://www.1websdirectory.com/": {
+      "status": "unverified: TimeoutError"
+    },
     "https://www.abc-directory.com/": {
       "policy_links": [
         "https://www.abc-directory.com/submiturl",
@@ -812,6 +834,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.tinylaunch.com/"
+    },
+    "https://www.tinystartups.co/": {
+      "status": "unverified: HTTPError"
     },
     "https://www.uneed.best/submit-a-tool": {
       "policy_links": [
