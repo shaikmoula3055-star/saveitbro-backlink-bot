@@ -17,6 +17,9 @@
     "https://aidatabase.com/submit": {
       "status": "unverified: URLError"
     },
+    "https://aidirectory.wiki/": {
+      "status": "unverified: HTTPError"
+    },
     "https://aimarketing.directory/": {
       "status": "unverified: HTTPError"
     },
@@ -44,6 +47,14 @@
     },
     "https://alternativeto.net/": {
       "status": "unverified: HTTPError"
+    },
+    "https://americanstartups.com/share-your-s": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://americanstartups.com/share-your-story/"
+    },
+    "https://biqstartups.co/overview/sub": {
+      "status": "unverified: gaierror"
     },
     "https://botlist.co/submit": {
       "status": "unverified: HTTPError"
@@ -692,6 +703,11 @@
       "status": "manual eligibility review required",
       "url": "https://www.launchvault.dev/"
     },
+    "https://www.launchvibe.app/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.launchvibe.app/"
+    },
     "https://www.marketinginternetdirectory.com/": {
       "policy_links": [
         "https://www.marketinginternetdirectory.com/submit.php",
@@ -774,6 +790,11 @@
     },
     "https://www.startupbenchmarks.com/": {
       "status": "unverified: HTTPError"
+    },
+    "https://www.startupbutton.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://www.startupbutton.com/"
     },
     "https://www.startupfa.st/": {
       "policy_links": [
