@@ -1,5 +1,8 @@
 {
   "candidates": {
+    "https://addaidirectory.com/": {
+      "status": "unverified: HTTPError"
+    },
     "https://aiagentsdirectory.com/": {
       "policy_links": [
         "https://aiagentsdirectory.com/submit-agency",
@@ -237,6 +240,16 @@
       "status": "manual eligibility review required",
       "url": "https://nextgentools.me/submit-your-tool/"
     },
+    "https://nicklaunches.com/submit": {
+      "policy_links": [
+        "https://nicklaunches.com/submit/",
+        "https://nicklaunches.com/signin/?callbackUrl=/submit/",
+        "https://nicklaunches.com/submit/new/",
+        "https://nicklaunches.com/signin/?callbackUrl=/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://nicklaunches.com/submit/"
+    },
     "https://nocodelist.co/submit": {
       "policy_links": [
         "https://nocodelist.co/submit",
@@ -253,6 +266,14 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://onepagelove.com/submit"
+    },
+    "https://opensaas.directory/": {
+      "policy_links": [
+        "https://opensaas.directory/projects/new",
+        "https://opensaas.directory/guidelines"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://opensaas.directory/"
     },
     "https://openstartuplist.com/": {
       "policy_links": [],
@@ -581,6 +602,9 @@
       "status": "manual eligibility review required",
       "url": "https://www.aidirectory.org/"
     },
+    "https://www.aitools.directory/": {
+      "status": "unverified: URLError"
+    },
     "https://www.aitoolzdir.com/submit": {
       "policy_links": [
         "https://www.aitoolzdir.com/submit"
@@ -872,6 +896,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.upsdirectory.com/"
+    },
+    "https://www.viralindiandiary.com/submit": {
+      "policy_links": [
+        "https://www.viralindiandiary.com/submit-startup-stories/",
+        "http://viralindiandiary.com/submit-here/",
+        "http://viralindiandiary.com/submit-here/",
+        "https://www.viralindiandiary.com/submit-here/#",
+        "http://viralindiandiary.com/submit-startup/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.viralindiandiary.com/submit-here/"
     },
     "https://www.webguruawards.com/site-submit": {
       "policy_links": [
