@@ -194,6 +194,15 @@
       "status": "manual eligibility review required",
       "url": "https://launchpedia.co/submit/"
     },
+    "https://launchy.tools/": {
+      "policy_links": [
+        "https://launchy.tools/submit",
+        "https://launchy.tools/submit",
+        "https://launchy.tools/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://launchy.tools/"
+    },
     "https://letsventure.com/join/startup": {
       "status": "unverified: HTTPError"
     },
@@ -323,6 +332,13 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://reallygoodemails.com/search/emails/submit"
+    },
+    "https://robodebut.com/submit-with-a-coding-agent": {
+      "policy_links": [
+        "https://robodebut.com/submit-with-a-coding-agent"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://robodebut.com/submit-with-a-coding-agent"
     },
     "https://saasaitools.com/submit": {
       "policy_links": [],
@@ -602,6 +618,9 @@
       "status": "manual eligibility review required",
       "url": "https://www.aidirectory.org/"
     },
+    "https://www.aistartups.net/": {
+      "status": "unverified: ValueError"
+    },
     "https://www.aitools.directory/": {
       "status": "unverified: URLError"
     },
@@ -740,6 +759,9 @@
       "status": "manual eligibility review required",
       "url": "https://www.marketinginternetdirectory.com/"
     },
+    "https://www.microstartups.co/": {
+      "status": "unverified: HTTPError"
+    },
     "https://www.one-sublime-directory.com/": {
       "policy_links": [
         "https://one-sublime-directory.com/submit"
@@ -819,6 +841,9 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://www.startupbutton.com/"
+    },
+    "https://www.startupcosts.co/signup": {
+      "status": "unverified: HTTPError"
     },
     "https://www.startupfa.st/": {
       "policy_links": [
