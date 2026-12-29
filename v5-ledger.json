@@ -34,6 +34,11 @@
     "https://aitooldirectory.com/submit": {
       "status": "unverified: HTTPError"
     },
+    "https://aitoolhouse.gumroad.com/l/submit-tool": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://aitoolhouse.gumroad.com/l/submit-tool"
+    },
     "https://aitoolhunt.com/submit": {
       "status": "unverified: HTTPError"
     },
@@ -74,6 +79,17 @@
     },
     "https://claudepro.directory/": {
       "status": "unverified: gaierror"
+    },
+    "https://codetrendy.com/submit": {
+      "policy_links": [
+        "https://codetrendy.com/submit",
+        "https://codetrendy.com/submit",
+        "https://codetrendy.com/submit",
+        "https://codetrendy.com/submit",
+        "https://codetrendy.com/login?callbackUrl=%2Fsubmit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://codetrendy.com/submit"
     },
     "https://coindoo.com/submit-press-release": {
       "policy_links": [
@@ -193,6 +209,16 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://launchpedia.co/submit/"
+    },
+    "https://launchwren.com/submit": {
+      "policy_links": [
+        "https://launchwren.com/auth/google?next=%2Fsubmit",
+        "https://launchwren.com/auth/google?next=%2Fsubmit",
+        "https://launchwren.com/submit",
+        "https://launchwren.com/auth/google?next=%2Fsubmit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://launchwren.com/submit"
     },
     "https://launchy.tools/": {
       "policy_links": [
@@ -347,6 +373,15 @@
     },
     "https://saascss.com/submit": {
       "status": "unverified: URLError"
+    },
+    "https://sitepatent.com/submit": {
+      "policy_links": [
+        "https://sitepatent.com/submit",
+        "https://sitepatent.com/submit",
+        "https://sitepatent.com/login?callbackUrl=%2Fsubmit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://sitepatent.com/submit"
     },
     "https://softwareadvice.com/vendors": {
       "status": "unverified: HTTPError"
@@ -656,6 +691,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.cipinet.com/submit.php"
+    },
+    "https://www.cssdesignawards.com/submit": {
+      "policy_links": [
+        "https://www.cssdesignawards.com/submit",
+        "https://www.cssdesignawards.com/submit",
+        "https://www.cssdesignawards.com/submit-step1?type=f",
+        "https://www.cssdesignawards.com/submit-step1?type=s",
+        "https://www.cssdesignawards.com/submit-step1?type=a"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.cssdesignawards.com/submit"
     },
     "https://www.directory6.org/": {
       "policy_links": [
