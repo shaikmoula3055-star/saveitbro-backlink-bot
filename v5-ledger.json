@@ -179,6 +179,11 @@
     "https://karostartup.com/advertise-with-us": {
       "status": "unverified: HTTPError"
     },
+    "https://killerstartups.com/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://killerstartups.com/"
+    },
     "https://lapa.ninja/submit": {
       "status": "unverified: HTTPError"
     },
@@ -532,6 +537,17 @@
     "https://submit.nextbigwhat.com/submit-your-startup": {
       "status": "unverified: HTTPError"
     },
+    "https://submitaitools.org/": {
+      "policy_links": [
+        "https://submitaitools.org/",
+        "https://submitaitools.org/submit-your-ai-tool/",
+        "https://submitaitools.org/submit-your-ai-tool/",
+        "https://submitaitools.org/submit-your-ai-tool/",
+        "https://submitaitools.org/submit-your-ai-tool/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://submitaitools.org/"
+    },
     "https://techdirectory.io/": {
       "policy_links": [],
       "status": "manual eligibility review required",
@@ -546,6 +562,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://thehiveindex.com/submit/"
+    },
+    "https://theresanaiforthat.com/get-featured": {
+      "status": "unverified: HTTPError"
     },
     "https://thesaasdir.com/submit": {
       "policy_links": [
@@ -703,6 +722,15 @@
       "status": "manual eligibility review required",
       "url": "https://www.cssdesignawards.com/submit"
     },
+    "https://www.csswinner.com/submitsite": {
+      "policy_links": [
+        "https://www.csswinner.com/submitsite",
+        "https://www.csswinner.com/submitsite",
+        "https://www.csswinner.com/submitsite"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.csswinner.com/submitsite"
+    },
     "https://www.directory6.org/": {
       "policy_links": [
         "https://directory6.org/submit"
@@ -741,6 +769,9 @@
     },
     "https://www.first100users.com/submit": {
       "status": "unverified: gaierror"
+    },
+    "https://www.futurepedia.io/submit-tool": {
+      "status": "unverified: HTTPError"
     },
     "https://www.futuretools.io/submit-a-tool": {
       "status": "unverified: HTTPError"
