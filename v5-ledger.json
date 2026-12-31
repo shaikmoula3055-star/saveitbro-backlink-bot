@@ -3,6 +3,15 @@
     "https://addaidirectory.com/": {
       "status": "unverified: HTTPError"
     },
+    "https://admiretheweb.com/submit": {
+      "policy_links": [
+        "https://admiretheweb.com/submit/",
+        "https://admiretheweb.com/submit/",
+        "https://admiretheweb.com/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://admiretheweb.com/submit/"
+    },
     "https://aiagentsdirectory.com/": {
       "policy_links": [
         "https://aiagentsdirectory.com/submit-agency",
@@ -52,6 +61,11 @@
     },
     "https://allthingsai.com/submit": {
       "status": "unverified: gaierror"
+    },
+    "https://alltopstartups.com/directory/submit-startup": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://alltopstartups.com/directory/submit-startup"
     },
     "https://alternativeto.net/": {
       "status": "unverified: HTTPError"
@@ -306,6 +320,15 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://onepagelove.com/submit"
+    },
+    "https://open-launch.com/": {
+      "policy_links": [
+        "https://open-launch.com/pricing",
+        "https://open-launch.com/pricing",
+        "https://open-launch.com/projects/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://open-launch.com/"
     },
     "https://opensaas.directory/": {
       "policy_links": [
@@ -601,6 +624,9 @@
     "https://top.gg/submit": {
       "status": "unverified: HTTPError"
     },
+    "https://topai.tools/submit": {
+      "status": "unverified: HTTPError"
+    },
     "https://twelve.tools/submit-your-tool": {
       "policy_links": [
         "https://twelve.tools/submit"
@@ -809,6 +835,14 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://www.justdirectory.org/"
+    },
+    "https://www.landingfolio.com/submit": {
+      "policy_links": [
+        "https://www.landingfolio.com/submit",
+        "https://www.landingfolio.com/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://www.landingfolio.com/submit"
     },
     "https://www.launchingnext.com/": {
       "policy_links": [],
