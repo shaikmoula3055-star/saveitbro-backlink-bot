@@ -51,6 +51,16 @@
     "https://aitoolhunt.com/submit": {
       "status": "unverified: HTTPError"
     },
+    "https://aitoolmall.com/submit": {
+      "policy_links": [
+        "https://aitoolmall.com/submit/",
+        "https://aitoolmall.com/submit/",
+        "https://aitoolmall.com/submit/",
+        "https://aitoolmall.com/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://aitoolmall.com/submit/"
+    },
     "https://aitoolsdirectory.com/submit-tool": {
       "policy_links": [
         "https://aitoolsdirectory.com/submit-tool",
@@ -131,6 +141,13 @@
       "status": "manual eligibility review required",
       "url": "https://dododirectory.com/"
     },
+    "https://easywithai.com/submit-tool": {
+      "policy_links": [
+        "https://easywithai.com/submit-tool/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://easywithai.com/submit-tool/"
+    },
     "https://ecomm.design/submit": {
       "policy_links": [
         "https://ecomm.design/submit",
@@ -153,6 +170,17 @@
       "status": "manual eligibility review required",
       "url": "https://fastlaunch.io/"
     },
+    "https://findmyaitool.com/submit-tool": {
+      "policy_links": [
+        "https://findmyaitool.com/submit-tool",
+        "https://findmyaitool.com/submit-agent",
+        "https://findmyaitool.com/submit-tool",
+        "https://findmyaitool.com/submit-agent",
+        "https://findmyaitool.com/submit-tool"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://findmyaitool.com/submit-tool"
+    },
     "https://flatui.com/submit-flat-ui-designs": {
       "policy_links": [
         "https://flatui.com/submit-flat-ui-designs/"
@@ -169,6 +197,13 @@
     },
     "https://futureagi.tools/submit": {
       "status": "unverified: gaierror"
+    },
+    "https://futurestartup.com/": {
+      "policy_links": [
+        "https://futurestartup.com/2019/09/04/future-startup-tell-us-startup/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://futurestartup.com/"
     },
     "https://getworm.com/submit-startup": {
       "policy_links": [],
@@ -398,6 +433,11 @@
       "policy_links": [],
       "status": "manual eligibility review required",
       "url": "https://saasaitools.com/join/"
+    },
+    "https://saascity.io/submit": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://saascity.io/saascity?submit=1"
     },
     "https://saascss.com/submit": {
       "status": "unverified: URLError"
