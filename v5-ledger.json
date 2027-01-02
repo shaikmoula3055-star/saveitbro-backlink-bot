@@ -69,6 +69,26 @@
       "status": "manual eligibility review required",
       "url": "https://aitoolsdirectory.com/submit-tool"
     },
+    "https://aitoptools.com/account/submit-tool": {
+      "policy_links": [
+        "https://aitoptools.com/claim-your-tool/",
+        "https://aitoptools.com/claim-your-tool/",
+        "https://aitoptools.com/claim-your-tool/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://aitoptools.com/claim-your-tool/"
+    },
+    "https://aiwith.me/submit": {
+      "policy_links": [
+        "https://aiwith.me/submit/",
+        "https://aiwith.me/submit/",
+        "https://aiwith.me/my/submit-records/",
+        "https://aiwith.me/submit/",
+        "https://aiwith.me/submit/"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://aiwith.me/submit"
+    },
     "https://allthingsai.com/submit": {
       "status": "unverified: gaierror"
     },
@@ -140,6 +160,17 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://dododirectory.com/"
+    },
+    "https://dokeyai.com/submit": {
+      "policy_links": [
+        "https://dokeyai.com/en/submit",
+        "https://dokeyai.com/en/submit",
+        "https://dokeyai.com/en/submit",
+        "https://dokeyai.com/en/submit",
+        "https://dokeyai.com/en/submit"
+      ],
+      "status": "manual eligibility review required",
+      "url": "https://dokeyai.com/submit"
     },
     "https://easywithai.com/submit-tool": {
       "policy_links": [
@@ -304,6 +335,11 @@
     },
     "https://maxibestof.one/submit": {
       "status": "unverified: HTTPError"
+    },
+    "https://microlaunch.net/": {
+      "policy_links": [],
+      "status": "manual eligibility review required",
+      "url": "https://microlaunch.net/"
     },
     "https://mystartuptool.com/": {
       "policy_links": [],
@@ -689,6 +725,9 @@
       ],
       "status": "manual eligibility review required",
       "url": "https://uno.directory/"
+    },
+    "https://welovewp.com/submit": {
+      "status": "unverified: HTTPError"
     },
     "https://whatlaunched.today/": {
       "policy_links": [
